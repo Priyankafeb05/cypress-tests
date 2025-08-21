@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../Javascript practice"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"workbench.editor.autoLockGroups": {
+			"default": true
+		}
+	}
+}
