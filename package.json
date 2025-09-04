@@ -4,14 +4,17 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "cypress:open" : "cypress open"
+    "cypress:open": "cypress open",
+    "Cypress: run": "npx cypress run",
+    "Cypress: chrome": "npx cypress run --browser chrome",
+    "Cypress: Spec": "npx cypress run --spec \"cypress/E2E/Practtestcase1/*/.cy.js\""
   },
-
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "cypress": "^14.2.1"
+    "cypress": "^14.2.1",
+    "mocha-junit-reporter": "^2.2.1"
   },
   "dependencies": {
     "aggregate-error": "^3.1.0",
